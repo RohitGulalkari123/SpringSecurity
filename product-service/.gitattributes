@@ -1,0 +1,24 @@
+/gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+
+# Logs
+logs/

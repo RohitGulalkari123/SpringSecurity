@@ -1,0 +1,3 @@
+rootProject.name = "SpringSecurity"
+include 'auth-service'
+include 'product-service'
